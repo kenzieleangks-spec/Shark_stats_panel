@@ -3,6 +3,14 @@
   "id": "sharkstats",
   "version": "${version}",
   "name": "Shark Stats Panel",
+  "description": "Custom dark-blue shark-themed GUI panel untuk menampilkan statistik pemain dan preview skin 3D (dibuka dengan tombol K). Dibuat oleh Vye78 & DeepSeek.",
+  "authors": [
+    "Vye78",
+    "DeepSeek",
+    "DrShark"
+  ],
+  "contact": {},
+  "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": ["com.kamu.sharkstats.client.SharkStatsClient"]
